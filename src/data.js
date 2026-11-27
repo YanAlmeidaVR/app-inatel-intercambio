@@ -1,9 +1,9 @@
 export const NIVEIS = ["A1", "A2", "B1", "B2", "C1", "C2"];
 
 export const ESTUDANTE = {
-  nome: "Lucas Andrade",
-  primeiroNome: "Lucas",
-  matricula: "1857",
+  nome: "Yan Almeida",
+  primeiroNome: "Yan",
+  matricula: "874",
   curso: "Engenharia de Software",
   periodo: 5,
   cr: 7.8,
