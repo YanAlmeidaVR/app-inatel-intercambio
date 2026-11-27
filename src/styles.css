@@ -1634,23 +1634,32 @@ select.chip {
 
 .gaveta-fundo {
   position: fixed;
-  inset: 0;
+  top: 0;
+  bottom: 0;
+  left: 50%;
   z-index: 50;
+  width: 100%;
+  max-width: 480px;
+  overflow: hidden;
+  transform: translateX(-50%);
+  visibility: hidden;
+  transition: background-color 0.25s, visibility 0s linear 0.28s;
   background-color: rgba(10, 25, 50, 0);
   pointer-events: none;
-  transition: background-color 0.25s;
 }
 
 .gaveta-fundo.aberta {
   background-color: rgba(10, 25, 50, 0.45);
   pointer-events: auto;
+  visibility: visible;
+  transition: background-color 0.25s, visibility 0s;
 }
 
 .gaveta {
   position: absolute;
   top: 0;
   bottom: 0;
-  left: max(0px, calc(50% - 240px));
+  left: 0;
   display: flex;
   flex-direction: column;
   width: min(300px, 82vw);
